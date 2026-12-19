@@ -1,2 +1,2 @@
 # mc-plugins
-Different minecraft plugins i have made
+Different minecraft plugins and mods i have made
